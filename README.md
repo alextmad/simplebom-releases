@@ -18,7 +18,7 @@ This page covers everything you need: install, your key, reporting a problem and
 
 SimpleBOM isn't signed yet, so Windows may warn you, and may do so again after an update.
 
-Your browser may warn that the file is not commonly downloaded. Choose to keep the file.
+In Edge, the download may say it isn't commonly downloaded and offer **Delete**. Don't choose Delete. Choose the three dots (**...**) beside it, then **Keep**, then **Show more**, then **Keep anyway**. Other browsers ask in a similar way: choose to keep the file.
 
 If you see **Windows protected your PC**, choose **More info**, then **Run anyway**.
 
